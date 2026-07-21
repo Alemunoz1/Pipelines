@@ -1,0 +1,22 @@
+# Ignorar archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar entornos virtuales
+venv/
+env/
+
+# Ignorar cachés de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignorar notebooks con checkpoints
+.ipynb_checkpoints/
+
+# Ignorar datasets grandes (ya que se descargan con kagglehub)
+data/*.csv
+
+# Ignorar archivos temporales
+*.log
+*.tmp
